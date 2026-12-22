@@ -6,11 +6,11 @@
     "lema": "Semanario de orientación católica · Arquidiócesis de Morelia",
     "emblema": "img/emblema-comunidad-cristiana.png",
     "ciudad": "Morelia, Michoacán",
-    "numeroEdicion": "3,263",
-    "fechaEdicion": "Domingo 11 de octubre de 2026",
+    "numeroEdicion": "3,273",
+    "fechaEdicion": "Domingo 20 de diciembre de 2026",
     "epoca": "Año LXXV · IV Época",
     "aniversario": "75 años de historia y formación",
-    "pdfEdicion": "contenidos/Edicion%203263.pdf",
+    "pdfEdicion": "contenidos/Edicion%203273.pdf",
     "facebook": "https://www.facebook.com/comunidadxna",
     "instagram": "#redes",
     "tiktok": "#redes",
@@ -18,7 +18,7 @@
     "mostrarEntrada": true,
     "aviso": {
       "visible": true,
-      "texto": "**Prototipo conceptual.** Contenidos tomados de la Edición N.º 3,263 (domingo 11 de octubre de 2026)."
+      "texto": "**Prototipo conceptual.** Contenidos tomados de la Edición N.º 3,273 (domingo 20 de diciembre de 2026)."
     }
   },
   "menu": [
@@ -60,24 +60,28 @@
     "titulo": "Última hora",
     "notas": [
       {
-        "texto": "Más de 80 mil peregrinos de la Arquidiócesis llegan a la Basílica de Guadalupe",
-        "enlace": "https://www.facebook.com/comunidadxna/posts/1793228935722848"
+        "texto": "Colecta a favor del Seminario Diocesano: 19 y 20 de diciembre",
+        "enlace": "contenidos/Edicion%203273.pdf#page=1"
       },
       {
-        "texto": "El Hospital de Nuestra Señora de la Salud estrena cinco habitaciones",
-        "enlace": "contenidos/Edicion%203263.pdf#page=12"
+        "texto": "El Arzobispo preside la fiesta de Nuestra Señora de Guadalupe en su Santuario de Morelia",
+        "enlace": "contenidos/Edicion%203273.pdf#page=9"
       },
       {
-        "texto": "Siete seminaristas reciben los ministerios de Lectorado y Acolitado",
-        "enlace": "contenidos/Edicion%203263.pdf#page=15"
+        "texto": "León XIV pide «desarmar la tecnología» en su mensaje para la Jornada Mundial de la Paz",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14"
       },
       {
-        "texto": "XLI EDPAJ «La Gran Fiesta de los Jóvenes»: 14 de noviembre",
-        "enlace": "contenidos/Edicion%203263.pdf#page=20"
+        "texto": "El Papa creará a sus primeros siete Cardenales el 22 de febrero de 2027",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14"
       },
       {
-        "texto": "Mes de las Misiones en San Jerónimo, Irámuco",
-        "enlace": "https://www.facebook.com/comunidadxna/posts/1791475015898240"
+        "texto": "Arteaga, Michoacán, camina por la paz tras recientes hechos de violencia",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14"
+      },
+      {
+        "texto": "Zitácuaro: bendicen las nuevas instalaciones del Archivo Histórico del Santuario de los Remedios",
+        "enlace": "contenidos/Edicion%203273.pdf#page=13"
       }
     ]
   },
@@ -85,46 +89,46 @@
     "visible": true,
     "notas": [
       {
-        "nombreCorto": "Hospital",
-        "imagen": "img/edicion-3263/hospital-bendicion.jpg",
-        "alt": "El Arzobispo José Armando Álvarez Cano bendice con agua bendita las nuevas áreas del Hospital de Nuestra Señora de la Salud",
-        "pie": "Mons. José Armando Álvarez Cano bendice las nuevas habitaciones del HNSS, en Morelia, el viernes 2 de octubre de 2026.",
-        "etiqueta": "Noticia principal · Acontecer diocesano",
-        "titulo": "Atención digna, segura y humana: el Hospital de Nuestra Señora de la Salud estrena cinco habitaciones",
-        "resumen": "El HNSS amplió su capacidad de hospitalización con la inauguración y bendición de cinco nuevas habitaciones en el tercer piso. El Arzobispo recordó que la renovación no busca rentabilidad, sino mejores servicios para quienes más lo necesitan.",
-        "autor": "Alberto Calderón Ramírez",
-        "fecha": "Edición del 11 de octubre de 2026",
+        "nombreCorto": "Navidad",
+        "imagen": "img/edicion-3273/navidad.jpg",
+        "alt": "Pintura de la adoración de los pastores: la Virgen María descubre al Niño Jesús en el pesebre, rodeada por San José, los pastores y un buey",
+        "pie": "La Navidad del Señor, tema central de esta edición.",
+        "etiqueta": "Noticia principal · Nuestro tema",
+        "titulo": "Dios se hizo Hombre… «y habitó entre nosotros»",
+        "resumen": "¿Cuál es el origen de la Navidad, qué significan sus cuatro Misas y qué enseñan el pesebre, los pañales y los pastores? Un recorrido por la Liturgia, los Evangelios y los signos de Belén.",
+        "autor": "",
+        "fecha": "Edición del 20 de diciembre de 2026",
         "paginas": "Págs. 12 y 13",
-        "enlace": "contenidos/Edicion%203263.pdf#page=12",
+        "enlace": "contenidos/Edicion%203273.pdf#page=12",
         "textoBoton": "Leer nota completa"
       },
       {
-        "nombreCorto": "Seminario",
-        "imagen": "img/edicion-3263/seminario-256.jpg",
-        "alt": "Seminaristas forman una figura humana en el patio del Seminario Diocesano de Morelia",
-        "pie": "Seminaristas en el patio del Seminario Diocesano de Morelia, en su 256 aniversario.",
-        "etiqueta": "Noticia principal · Seminario",
-        "titulo": "El Seminario celebra 256 años de historia y formación",
-        "resumen": "En el aniversario del Seminario Diocesano de Morelia, siete seminaristas recibieron los ministerios de Lectorado y Acolitado.",
+        "nombreCorto": "Guadalupe",
+        "imagen": "img/edicion-3273/santuario-guadalupe-morelia.jpg",
+        "alt": "El Arzobispo José Armando Álvarez Cano, con mitra y casulla, levanta la mano ante un gran arreglo de rosas en el Santuario de Guadalupe de Morelia",
+        "pie": "Fiesta en el Santuario de Guadalupe de Morelia, el sábado 12 de diciembre de 2026.",
+        "etiqueta": "Noticia principal · Fiestas guadalupanas",
+        "titulo": "«Yo soy la Madre del verdadero Dios»: fiesta en el Santuario de Guadalupe de Morelia",
+        "resumen": "Mons. José Armando Álvarez Cano presidió la Eucaristía del 12 de diciembre, llamó a valorar la vida y la dignidad de cada persona, y bendijo las rosas de los peregrinos.",
         "autor": "",
-        "fecha": "Edición del 11 de octubre de 2026",
-        "paginas": "Pág. 16",
-        "enlace": "contenidos/Edicion%203263.pdf#page=15",
+        "fecha": "Edición del 20 de diciembre de 2026",
+        "paginas": "Pág. 9",
+        "enlace": "contenidos/Edicion%203273.pdf#page=9",
         "textoBoton": "Leer nota completa"
       },
       {
-        "nombreCorto": "San Miguel",
-        "imagen": "img/edicion-3263/san-miguel-uriangato.jpg",
-        "alt": "Interior de la Parroquia de San Miguel Arcángel de Uriangato, adornado con cortinajes rojos y blancos, durante la Eucaristía de la fiesta patronal",
-        "pie": "Fiesta patronal en la Parroquia de San Miguel Arcángel, en Uriangato, Gto.",
-        "etiqueta": "Noticia principal · Cobertura especial",
-        "titulo": "«¿Quién como Dios?»: así celebró la Arquidiócesis a San Miguel Arcángel",
-        "resumen": "Crónicas de las fiestas del 29 de septiembre en Uriangato, Jerécuaro, Curahuango, Morelia, Tarimoro, Eménguaro, Charo, Epejan y Tarímbaro.",
-        "autor": "",
-        "fecha": "Edición del 11 de octubre de 2026",
-        "paginas": "Págs. 5 a 9",
-        "enlace": "contenidos/Edicion%203263.pdf#page=5",
-        "textoBoton": "Leer cobertura"
+        "nombreCorto": "San Juan Diego",
+        "imagen": "img/edicion-3273/san-juan-diego-san-pedro-pareo.jpg",
+        "alt": "El Arzobispo, con mitra y báculo, junto a fieles con trajes tradicionales y arreglos florales en la cancha de San Pedro Pareo",
+        "pie": "Fiesta patronal en San Pedro Pareo, municipio de Pátzcuaro, el miércoles 9 de diciembre de 2026.",
+        "etiqueta": "Noticia principal · Acontecer diocesano",
+        "titulo": "San Juan Diego, hombre fiel a Dios: fiesta en San Pedro Pareo",
+        "resumen": "Las comunidades de la Parroquia llegaron en procesión con sus imágenes para la Eucaristía que presidió el Arzobispo, quien recordó que Dios se fija en la gente sencilla y humilde.",
+        "autor": "Juan Luis Valdovinos",
+        "fecha": "Edición del 20 de diciembre de 2026",
+        "paginas": "Pág. 5",
+        "enlace": "contenidos/Edicion%203273.pdf#page=5",
+        "textoBoton": "Leer nota completa"
       }
     ]
   },
@@ -144,56 +148,56 @@
     "visible": true,
     "titulo": "Edición de la semana",
     "enlaceAnteriores": "#",
-    "portada": "img/edicion-3263/portada.jpg",
-    "altPortada": "Portada de la Edición 3,263: «Atención digna, segura y humana» y «256 años de historia y formación»",
-    "liturgia": "XXVIII Domingo del Tiempo Ordinario",
-    "pesoPdf": "12 MB",
+    "portada": "img/edicion-3273/portada.jpg",
+    "altPortada": "Portada de la Edición 3,273: «Dios se hizo Hombre…» y «Colecta a favor del Seminario Diocesano»",
+    "liturgia": "IV Domingo de Adviento",
+    "pesoPdf": "3.5 MB",
     "evangelio": {
       "visible": true,
-      "etiqueta": "El Evangelio del domingo · Mt 22, 1-14",
-      "titulo": "«¿Cómo has entrado aquí sin traje de fiesta?»: la parábola del banquete de bodas",
-      "enlace": "contenidos/Edicion%203263.pdf#page=3",
-      "texto": "La Voz del Pastor · [«Dios invita, pero no obliga»](contenidos/Edicion%203263.pdf#page=2), homilía de Mons. José Armando Álvarez Cano, Arzobispo de Morelia.",
-      "nota": "Págs. 2 y 3 · Homilía, lecturas y reflexión del P. J. Trinidad Lomelí Ochoa"
+      "etiqueta": "El Evangelio del domingo · Lc 1, 26-38",
+      "titulo": "«Él será grande y será llamado Hijo del Altísimo»: la Anunciación a María",
+      "enlace": "contenidos/Edicion%203273.pdf#page=3",
+      "texto": "La Voz del Pastor · [«Abramos nuestro corazón a Dios»](contenidos/Edicion%203273.pdf#page=2), mensaje de Mons. José Armando Álvarez Cano, Arzobispo de Morelia.",
+      "nota": "Págs. 2 y 3 · Mensaje, lecturas y homilía del P. Miguel Martínez Cruz"
     },
     "articulos": [
       {
         "etiqueta": "Editorial",
-        "titulo": "¡Como me ves, te verás!",
-        "enlace": "contenidos/Edicion%203263.pdf#page=4",
-        "resumen": "Un llamado a cuidar a los abuelos, expuestos a accidentes, abusos y fraudes. Pág. 4",
+        "titulo": "Que no le digan, que no le cuenten (I)",
+        "enlace": "contenidos/Edicion%203273.pdf#page=4",
+        "resumen": "Alerta sobre los «catequistas patito», que cobran por preparar para los Sacramentos al margen de la Parroquia. Pág. 4",
         "imagen": "",
         "alt": ""
       },
       {
-        "etiqueta": "Seminario",
-        "titulo": "El Seminario celebra 256 años de historia y formación",
-        "enlace": "contenidos/Edicion%203263.pdf#page=15",
-        "resumen": "Siete seminaristas reciben los ministerios de Lectorado y Acolitado. Pág. 16",
-        "imagen": "img/edicion-3263/seminario-256.jpg",
-        "alt": "Seminaristas forman una figura humana en el patio del Seminario Diocesano de Morelia"
+        "etiqueta": "Zitácuaro",
+        "titulo": "Bendicen las nuevas instalaciones del Archivo Histórico del Santuario de los Remedios",
+        "enlace": "contenidos/Edicion%203273.pdf#page=13",
+        "resumen": "El espacio resguardará documentos de 1781 a 1967 y albergará la Notaría Parroquial. Pág. 14",
+        "imagen": "img/edicion-3273/archivo-historico-zitacuaro.jpg",
+        "alt": "Sacerdotes y colaboradoras de la parroquia, de pie en el pórtico, durante la bendición de las nuevas instalaciones en Zitácuaro"
       },
       {
-        "etiqueta": "Fiestas patronales",
-        "titulo": "San Francisco de Asís, a 800 años de su tránsito",
-        "enlace": "contenidos/Edicion%203263.pdf#page=13",
-        "resumen": "Fiestas en Acámbaro, Ihuatzio, Tzintzuntzan y Angamacutiro. Págs. 14 y 15",
+        "etiqueta": "Fiesta en Huapango, Gto.",
+        "titulo": "María, Madre de Dios, por quien se vive",
+        "enlace": "contenidos/Edicion%203273.pdf#page=13",
+        "resumen": "El P. Javier Solís Muñoz, Vicario Episcopal de la Zona I, presidió la fiesta patronal del 14 de diciembre. Pág. 14",
         "imagen": "",
         "alt": ""
       },
       {
-        "etiqueta": "Fiestas patronales",
-        "titulo": "San Jerónimo, un apasionado de las Escrituras",
-        "enlace": "contenidos/Edicion%203263.pdf#page=10",
-        "resumen": "El Cardenal Alberto Suárez Inda preside la fiesta en Huandacareo; también se celebró en Irámuco. Pág. 10",
+        "etiqueta": "Iglesia y mundo",
+        "titulo": "El Papa: que la política desarme la tecnología para servir a la paz",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14",
+        "resumen": "Mensaje de León XIV para la 60ª Jornada Mundial de la Paz, el 1 de enero de 2027. Pág. 15",
         "imagen": "",
         "alt": ""
       },
       {
-        "etiqueta": "Toma de posesión",
-        "titulo": "«Vengo a caminar para trabajar juntos en la fe»",
-        "enlace": "contenidos/Edicion%203263.pdf#page=11",
-        "resumen": "Fr. Daniel Martínez Vega, O.F.M., nuevo Párroco de Santiago Apóstol, en Coroneo, Gto. Pág. 11",
+        "etiqueta": "Iglesia en México",
+        "titulo": "Libertad religiosa, un desafío cotidiano para familias y escuelas",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14",
+        "resumen": "El P. Eduardo Corral Merino presentó su libro en la FIL de Guadalajara 2026. Pág. 15",
         "imagen": "",
         "alt": ""
       }
@@ -202,33 +206,48 @@
     "columnas": [
       {
         "autor": "P. Rubén Hernández Colín",
-        "titulo": "Pastoral diocesana: Mes de las Misiones",
-        "enlace": "contenidos/Edicion%203263.pdf#page=16"
+        "titulo": "Pastoral diocesana: Navidad, aprender de Jesús a estar cerca",
+        "enlace": "contenidos/Edicion%203273.pdf#page=15"
       },
       {
         "autor": "P. Miguel Martínez Cruz",
-        "titulo": "Catequesis: el catequista mistagogo (III)",
-        "enlace": "contenidos/Edicion%203263.pdf#page=16"
+        "titulo": "Catequesis: la Navidad es contemplación",
+        "enlace": "contenidos/Edicion%203273.pdf#page=15"
+      },
+      {
+        "autor": "Eva Sánchez Magaña",
+        "titulo": "V Centenario Guadalupano: construir la «Casita Sagrada»",
+        "enlace": "contenidos/Edicion%203273.pdf#page=16"
       },
       {
         "autor": "P. David Torres Ponce",
-        "titulo": "Espacio Misión: apertura del Mes de las Misiones",
-        "enlace": "contenidos/Edicion%203263.pdf#page=17"
+        "titulo": "Espacio Misión: la Obra de San Pedro Apóstol (POSPA)",
+        "enlace": "contenidos/Edicion%203273.pdf#page=16"
       },
       {
-        "autor": "P. Lorenzo Orozco Mata",
-        "titulo": "Música sacra: «Que habléis una sola cosa…»",
-        "enlace": "contenidos/Edicion%203263.pdf#page=17"
+        "autor": "P. Gabriel Cortez López",
+        "titulo": "Mi Seminario: la experiencia de Parroquia",
+        "enlace": "contenidos/Edicion%203273.pdf#page=17"
       },
       {
         "autor": "P. Rigoberto Beltrán Vargas y Perla Raquel García Pérez",
-        "titulo": "Enfoques: 12 años después",
-        "enlace": "contenidos/Edicion%203263.pdf#page=18"
+        "titulo": "Enfoques: un camino largo (2/3)",
+        "enlace": "contenidos/Edicion%203273.pdf#page=18"
       },
       {
         "autor": "J. Armando Aburto Cedeño",
-        "titulo": "Reflexiones de un laico: recta final del año",
-        "enlace": "contenidos/Edicion%203263.pdf#page=18"
+        "titulo": "Este laico recomienda: ¿En qué creen los que no creen?",
+        "enlace": "contenidos/Edicion%203273.pdf#page=18"
+      },
+      {
+        "autor": "Enrique Cervantes Ávila",
+        "titulo": "Comunicápsulas: las Posadas, devoción novohispana que perdura",
+        "enlace": "contenidos/Edicion%203273.pdf#page=5"
+      },
+      {
+        "autor": "Alma Ibarrola Macouzet",
+        "titulo": "De buen ver: cine para esta Navidad",
+        "enlace": "contenidos/Edicion%203273.pdf#page=19"
       }
     ]
   },
@@ -252,36 +271,36 @@
       }
     ],
     "cobertura": {
-      "imagen": "img/edicion-3263/san-miguel-uriangato.jpg",
-      "alt": "Interior de la Parroquia de San Miguel Arcángel de Uriangato, adornado con cortinajes rojos y blancos, durante la Eucaristía de la fiesta patronal",
-      "pie": "Fiesta en Uriangato, Gto.",
+      "imagen": "img/edicion-3273/villa-jimenez.jpg",
+      "alt": "Fieles con trajes tradicionales posan ante el altar adornado con flores de Nochebuena en la Parroquia de Villa Jiménez",
+      "pie": "Fiesta en Villa Jiménez, Mich.",
       "etiqueta": "Cobertura especial",
-      "titulo": "«¿Quién como Dios?»: así celebró la Arquidiócesis a San Miguel Arcángel",
-      "enlace": "contenidos/Edicion%203263.pdf#page=5",
-      "resumen": "Crónicas de las fiestas del 29 de septiembre en Uriangato, Jerécuaro, Curahuango, Morelia, Tarimoro, Eménguaro, Charo, Epejan y Tarímbaro.",
-      "paginas": "Págs. 5 a 9"
+      "titulo": "Fiestas guadalupanas: así celebró la Arquidiócesis a la Morenita del Tepeyac",
+      "enlace": "contenidos/Edicion%203273.pdf#page=6",
+      "resumen": "Crónicas del 12 de diciembre en La Piedad, Atapaneo, Cantabria, El Granjenal, El Fresno, Tepuxtepec, Villa Jiménez, Morelia, Zitácuaro y Pátzcuaro.",
+      "paginas": "Págs. 6 a 11"
     },
     "tituloAlDia": "Al día",
     "alDia": [
       {
-        "fecha": "11 oct",
-        "texto": "Más de 80 mil peregrinos de la Arquidiócesis llegan a la Basílica de Guadalupe",
-        "enlace": "https://www.facebook.com/comunidadxna/posts/1793228935722848"
+        "fecha": "20 dic",
+        "texto": "Colecta a favor del Seminario Diocesano, sábado 19 y domingo 20 de diciembre",
+        "enlace": "contenidos/Edicion%203273.pdf#page=1"
       },
       {
-        "fecha": "14 nov",
-        "texto": "XLI EDPAJ «La Gran Fiesta de los Jóvenes»: de la Catedral al Estadio Francisco Villa, 8:30 h",
-        "enlace": "contenidos/Edicion%203263.pdf#page=20"
+        "fecha": "1 ene",
+        "texto": "60ª Jornada Mundial de la Paz: «Desarmar la tecnología, servir a la paz»",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14"
       },
       {
-        "fecha": "4 oct",
-        "texto": "Siete seminaristas reciben los ministerios de Lectorado y Acolitado",
-        "enlace": "contenidos/Edicion%203263.pdf#page=15"
+        "fecha": "14 dic",
+        "texto": "Huapango, Gto., celebra a Nuestra Señora de Guadalupe",
+        "enlace": "contenidos/Edicion%203273.pdf#page=13"
       },
       {
-        "fecha": "11 oct",
-        "texto": "Galería: Mes de las Misiones en la parroquia de San Jerónimo, Irámuco",
-        "enlace": "https://www.facebook.com/comunidadxna/posts/1791475015898240"
+        "fecha": "11 dic",
+        "texto": "Arteaga, Michoacán, camina por la paz tras recientes hechos de violencia",
+        "enlace": "contenidos/Edicion%203273.pdf#page=14"
       }
     ]
   },
@@ -412,64 +431,69 @@
     "visible": true,
     "sumario": [
       {
-        "titulo": "La Voz del Pastor: «Dios invita, pero no obliga»",
+        "titulo": "La Voz del Pastor: «Abramos nuestro corazón a Dios»",
         "pagina": "2",
         "hoja": 2
       },
       {
-        "titulo": "El Evangelio del domingo (Mt 22, 1-14)",
+        "titulo": "El Evangelio del domingo (Lc 1, 26-38)",
         "pagina": "3",
         "hoja": 3
       },
       {
-        "titulo": "Editorial: «¡Como me ves, te verás!»",
+        "titulo": "Editorial: «Que no le digan, que no le cuenten (I)»",
         "pagina": "4",
         "hoja": 4
       },
       {
-        "titulo": "Fiestas de San Miguel Arcángel",
-        "pagina": "5 a 9",
+        "titulo": "San Juan Diego, en San Pedro Pareo",
+        "pagina": "5",
         "hoja": 5
       },
       {
-        "titulo": "San Jerónimo, en Huandacareo e Irámuco",
-        "pagina": "10",
-        "hoja": 10
+        "titulo": "Fiestas guadalupanas",
+        "pagina": "6 a 11",
+        "hoja": 6
       },
       {
-        "titulo": "Toma de posesión en Coroneo, Gto.",
-        "pagina": "11",
-        "hoja": 11
-      },
-      {
-        "titulo": "Hospital de Nuestra Señora de la Salud",
+        "titulo": "Nuestro tema: la Navidad del Señor",
         "pagina": "12 y 13",
         "hoja": 12
       },
       {
-        "titulo": "San Francisco de Asís",
-        "pagina": "14 y 15",
+        "titulo": "Archivo Histórico de Zitácuaro y fiesta en Huapango, Gto.",
+        "pagina": "14",
         "hoja": 13
       },
       {
-        "titulo": "Seminario: 256 años",
-        "pagina": "16",
-        "hoja": 15
+        "titulo": "Iglesia y mundo",
+        "pagina": "15",
+        "hoja": 14
       },
       {
         "titulo": "Pastoral y opinión",
-        "pagina": "17 a 19",
-        "hoja": 16
+        "pagina": "16 a 19",
+        "hoja": 15
       },
       {
-        "titulo": "Avisos y pasatiempos",
+        "titulo": "Avisos y pasatiempo",
         "pagina": "20",
         "hoja": 19
+      },
+      {
+        "titulo": "Espacio DIPAJ",
+        "pagina": "21",
+        "hoja": 20
       },
       {
         "titulo": "Cíber Comunidad",
         "pagina": "22",
         "hoja": 21
+      },
+      {
+        "titulo": "Quo Vadis?, sección juvenil",
+        "pagina": "23",
+        "hoja": 22
       }
     ],
     "sugerencias": [
@@ -479,19 +503,19 @@
       },
       {
         "texto": "El Evangelio del domingo",
-        "busqueda": "evangelio banquete de bodas"
+        "busqueda": "evangelio ángel gabriel nazaret"
       },
       {
         "texto": "Editorial",
-        "busqueda": "editorial como me ves te veras"
+        "busqueda": "catequistas patito"
       },
       {
-        "texto": "Hospital",
-        "busqueda": "hospital nuevas habitaciones"
+        "texto": "Navidad",
+        "busqueda": "navidad pesebre pañales"
       },
       {
-        "texto": "Seminario",
-        "busqueda": "seminario 256 años ministerios"
+        "texto": "Fiestas guadalupanas",
+        "busqueda": "fiesta virgen guadalupe santuario morelia"
       },
       {
         "texto": "¿Quién dirige el periódico?",
